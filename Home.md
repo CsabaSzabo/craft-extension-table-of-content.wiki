@@ -5,3 +5,5 @@
 * [ ] Refresh the already appended TOC
 * [ ] Adding internal deeplinks
 * [ ] Check latest GitHub version and suggest update if exists
+* [ ] TOC preview should have the same UI and the created TOC
+* [ ] Options to define block colors, block decoration and focus decoration
