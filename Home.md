@@ -7,3 +7,4 @@
 * [ ] Check latest GitHub version and suggest update if exists
 * [ ] TOC preview should have the same UI and the created TOC
 * [ ] Options to define block colors, block decoration and focus decoration
+* [ ] Display title of subpages which are not _title_, _subtitle_ of _heading_ styled
