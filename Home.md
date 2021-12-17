@@ -9,3 +9,9 @@
 * [ ] Check latest GitHub version and suggest update if exists
 * [ ] TOC preview should have the same UI as the created TOC
 * [ ] Options to define block color, block decoration and focus decoration
+
+### Future potentials
+These features are are not yet supported by Craft Extension API.
+
+* ToC for folders - _waiting for API to read all documents in a folder_
+* Automatic TOC preview update - _waiting for document change listener API_
